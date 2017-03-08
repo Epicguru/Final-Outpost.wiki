@@ -1,11 +1,4 @@
 # Final Outpost
 ### The modding-friendly open-source mashup thing!
 Welcome to the Final-Outpost wiki!
-This is something I should really do!
-- Visit my website at www.epicguru.co.uk
-
-
-```
-public static void main(String... args){
-}
-```
+This is a WIP about how to develop plugins and also contains information about the core API content.
