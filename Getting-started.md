@@ -1,4 +1,3 @@
-# Getting started
 Final Outpost is an open source community driven game that encourages modding and community created content.
 Wheather you want to create a plugin (a mod), contribute to the official game, or just browse the source for this project, there is one starting point.
 
