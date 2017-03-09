@@ -12,6 +12,11 @@ Plugins form a core part of Final Outpost. They are what run the game, using the
 ### Creating a plugin
 Chances are you want to create content for the game. This must be done using a plugin, so the first step is to create one. 
 
-To start you will have had to cloned the repository into your preferred IDE - mine is eclipse - and refreshed the gradle dependencies. There should be no errors in the program assuming that you cloned the _master_ branch. If there are any, try refreshing the gradle dependencies.
+To start you will have had to cloned the repository into your preferred IDE - mine is eclipse - and refreshed the gradle dependencies. There should be no errors in the program assuming that you cloned the _master_ branch. If there are any, try refreshing the gradle dependencies. You should see _at least_ 4 gradle projects: 
+- **Game**          - The container project that bundles all other projects together.
+- **Engine**        - The, duh, game engine that runs all plugins and contains the games' high level API.
+- **FinalOutpost**  - The plugin that adds all official _vanilla_ content to the game. Also known as the _core_ plugin.
+- **ExamplePlugin** - An example plugin that does nothing and simply serves as a template or a reference for newcomers (that's you!).
+- **PluginTool (Optional)** - May not show up immediately, but is contained within the root folder (normally Game) and is a very useful tool for plugin developers. You might have to explicitly import this project. The executable jar file for this tool can be found within the Game project.
 
 
