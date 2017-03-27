@@ -1,1 +1,1 @@
-JPhysics is the simple rectangle based physics engine that final outpost uses.
+JPhysics is the simple rectangle based physics engine that Final Outpost uses.
