@@ -7,7 +7,7 @@ If you are creating a plugin, how you structure and write code is completely up 
 3. The structure of code must follow that of the main project. This means that if Tile objects are all stored in separate files, your code must do the same.
 3. Whitespace must be used to increase readability. Large chunks of unreadable code may be requested to be re-writen.
 
-## Recomndations
+## Recomendations
 If you are unsure about any of the above requirements, or you need help achieving them, do not hesitate to create an issue on the github page. I would be happy to help.
 Also remember that you do not have to be very experienced to contribute.
 Artists, level designers, animators and anyone creative is welcome to the project. If you are new, try scrolling through the issues section looking for small tasks that you could fix. You could also try something simple like creating a tile for the game, and creating a pull request. See the contributing page for more info on contributing.
